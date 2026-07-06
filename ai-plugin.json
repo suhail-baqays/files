@@ -1,0 +1,16 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Qymny — Resume Analyzer",
+  "name_for_model": "qymny_resume_analyzer",
+  "description_for_human": "Score a resume against a job description and get keyword/ATS feedback, in English or Arabic.",
+  "description_for_model": "Use this tool to evaluate a candidate resume PDF against a target job description. Call POST /api/analyze with multipart form data containing 'resume' (PDF file, English or Arabic) and 'jobDescription' (plain text). Returns a JSON object: { score: number (0-100), strengths: string[], gaps: string[], missingKeywords: string[], atsWarnings: string[], language: 'en' | 'ar' }.",
+  "auth": { "type": "none" },
+  "api": {
+    "type": "openapi",
+    "url": "https://qymny.app/api/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://qymny.app/logo.png",
+  "contact_email": "support@qymny.app",
+  "legal_info_url": "https://qymny.app/legal"
+}

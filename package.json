@@ -1,0 +1,34 @@
+{
+  "name": "qymny",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "lenis": "^1.1.0",
+    "gsap": "^3.12.5",
+    "framer-motion": "^11.0.0",
+    "@react-three/fiber": "^8.17.0",
+    "three": "^0.165.0",
+    "lottie-react": "^2.4.0",
+    "openai": "^4.60.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.165.0",
+    "@types/pdf-parse": "^1.1.4"
+  }
+}

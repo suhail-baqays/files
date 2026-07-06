@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* --- Color tokens ------------------------------------------------- */
+  --ink: #0b0f19;
+  --surface: #141a2a;
+  --surface-raised: #1b2338;
+  --line: #2a3350;
+  --foreground: #edeff7;
+  --muted: #8892b0;
+  --signal: #3fe0c5;   /* active scan / radar sweep */
+  --verdict: #e8b84b;  /* the score itself */
+  --danger: #e2634f;   /* critical gaps only */
+
+  /* --- Type tokens ---------------------------------------------------- */
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body-ar: "IBM Plex Sans Arabic", ui-sans-serif, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* --- Motion tokens ---------------------------------------------------- */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 420ms;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--font-body-ar);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background: var(--ink);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
